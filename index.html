@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="form-box">
+
+        <h2>Student Registration Form</h2>
+
+        
+        <form action="/gogogogogoog" method="post">
+
+            <div class="field">
+                <label>First Name</label>
+                <input type="text" name="first_name">
+            </div>
+
+            <div class="field">
+                <label>Last Name</label>
+                <input type="text" name="last_name">
+            </div>
+
+            <div class="field">
+                <label>Date of Birth</label>
+                <div class="row">
+                    <div><select name="day"><option>Day</option></select></div>
+                    <div><select name="month"><option>Month</option></select></div>
+                    <div><select name="year"><option>Year</option></select></div>
+                </div>
+            </div>
+
+            <div class="field">
+                <label>Email ID</label>
+                <input type="email" name="email">
+            </div>
+
+            <div class="field">
+                <label>Mobile Number</label>
+                <input type="text" name="mobile">
+            </div>
+
+            <div class="field">
+                <label>Gender</label>
+                <div class="inline-options">
+                    <label><input type="radio" name="gender" value="male"> Male</label>
+                    <label><input type="radio" name="gender" value="female"> Female</label>
+                </div>
+            </div>
+
+            <div class="field">
+                <label>Address</label>
+                <textarea name="address" rows="3"></textarea>
+            </div>
+
+            <div class="row field">
+                <div>
+                    <label>City</label>
+                    <input type="text" name="city">
+                </div>
+
+                <div>
+                    <label>PIN Code</label>
+                    <input type="text" name="pin">
+                </div>
+
+                <div>
+                    <label>State</label>
+                    <input type="text" name="state">
+                </div>
+            </div>
+
+            <div class="field">
+                <label>Country</label>
+                <select name="country">
+                    <option>Select Country</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label>Hobbies</label>
+                <div class="inline-options">
+                    <label><input type="checkbox" name="hobby" value="drawing"> Drawing</label>
+                    <label><input type="checkbox" name="hobby" value="singing"> Singing</label>
+                    <label><input type="checkbox" name="hobby" value="dancing"> Dancing</label>
+                    <label><input type="checkbox" name="hobby" value="sketching"> Sketching</label>
+                    <label><input type="checkbox" name="hobby" value="others"> Others</label>
+                </div>
+            </div>
+
+            <div class="field">
+                <label>Qualification</label>
+
+                <b>Class X</b>
+                <div class="row">
+                    <input type="text" name="x_board" placeholder="Board">
+                    <input type="text" name="x_percent" placeholder="Percentage">
+                    <input type="text" name="x_year" placeholder="Year">
+                </div>
+
+                <b>Class XII</b>
+                <div class="row">
+                    <input type="text" name="xii_board" placeholder="Board">
+                    <input type="text" name="xii_percent" placeholder="Percentage">
+                    <input type="text" name="xii_year" placeholder="Year">
+                </div>
+
+                <b>Graduation</b>
+                <div class="row">
+                    <input type="text" name="grad_board" placeholder="Board">
+                    <input type="text" name="grad_percent" placeholder="Percentage">
+                    <input type="text" name="grad_year" placeholder="Year">
+                </div>
+
+                <b>Masters</b>
+                <div class="row">
+                    <input type="text" name="m_board" placeholder="Board">
+                    <input type="text" name="m_percent" placeholder="Percentage">
+                    <input type="text" name="m_year" placeholder="Year">
+                </div>
+            </div>
+
+            <div class="field">
+                <label>Courses Applied For</label>
+                <div class="inline-options">
+                    <label><input type="radio" name="course" value="bca"> BCA</label>
+                    <label><input type="radio" name="course" value="bcom"> B.Com</label>
+                    <label><input type="radio" name="course" value="bsc"> B.Sc</label>
+                    <label><input type="radio" name="course" value="ba"> B.A</label>
+                </div>
+            </div>
+
+            
+            <div class="button-area">
+                <button type="reset" class="reset-btn">Reset</button>
+                <button type="submit" class="submit-btn">Submit</button>
+            </div>
+        </form>
+        
+
+    </div>
+
+</body>
+</html>
